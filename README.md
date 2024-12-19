@@ -2,9 +2,9 @@
 
 Aluno na Fatec cotia ,Tecnologia em Desenvolvimento de Software Multiplataforma.
 
-🔭 Atualmente desenvolvendo um software para a atletica da faculdade onde estudo.
+🔭 Atualmente desenvolvendo um jogo com colegas de sala na FATEC.
 
-💬 Tenho 27 anos e estou atualmente cursando o primeiro semestre na faculdade de Tecnologia na FATEC, com ênfase em Desenvolvimento de Software Multiplataforma. Essa jornada acadêmica representa uma descoberta tardia, mas extremamente significativa, em minha vida. Após explorar diferentes setores e funções, encontrei meu verdadeiro propósito na programação.
+💬 Tenho 28 anos e estou atualmente cursando o quarto semestre na faculdade de Tecnologia na FATEC, com ênfase em Desenvolvimento de Software Multiplataforma. Essa jornada acadêmica representa uma descoberta tardia, mas extremamente significativa, em minha vida. Após explorar diferentes setores e funções, encontrei meu verdadeiro propósito na programação.
 
 ---
 
